@@ -1,0 +1,36 @@
+#root {
+  width: 100%;
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.kartica {
+  background-color: cadetblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card1 {
+  font-weight: bold;
+  font-style: italic;
+  font-size: 50px;
+  color: red;
+}
+
+header,
+footer {
+  background-color: blue;
+  color: white;
+  height: 40px;
+  font-weight: bold;
+  text-align: center;
+}
