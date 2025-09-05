@@ -1,14 +1,49 @@
 #root {
   width: 100%;
+  background-color: rgb(214, 214, 214);
+}
+
+h2 {
+  color: red;
 }
 
 .container {
+  display: flex;
+}
+
+.header {
+  width: 100%;
+  background-color: white;
+  color: black;
+  top: 0;
+  border-bottom: 2px solid black;
+  height: 70px;
+  z-index: 1;
+  position: fixed;
+}
+
+.cartDiv {
+  display: flex;
+}
+
+.cartDiv img:hover {
+  cursor: pointer;
+}
+
+.header img {
+  width: 70px;
+  height: 70px;
+}
+
+.Gridcontainer {
+  width: 60%;
   margin-left: auto;
   margin-right: auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   padding: 20px;
+  margin-top: 100px;
 }
 
 .kartica {
@@ -26,11 +61,64 @@
   color: red;
 }
 
-header,
 footer {
-  background-color: blue;
-  color: white;
+  background-color: white;
+  color: black;
   height: 40px;
   font-weight: bold;
   text-align: center;
+  z-index: 1;
+}
+
+.productCard img {
+  width: 70%;
+  height: 70%;
+}
+
+.sideBar {
+  background-color: white;
+  width: 15%;
+  height: 100vh;
+  position: fixed;
+  color: black;
+  margin-top: 70px;
+  border-right: 2px solid black;
+  padding: 15px;
+}
+
+#checkout {
+  position: absolute;
+  bottom: 0;
+  margin: 123px;
+}
+
+.sidebarContainer {
+  display: flex;
+  gap: 5px;
+}
+.sidebarContainer p {
+  font-weight: bold;
+}
+.sidebarContainer button {
+  background-color: red;
+}
+
+.addButton {
+  background-color: green !important;
+}
+
+.toolbar {
+  background-color: white;
+  width: 15%;
+  right: 0;
+  height: 100vh;
+  position: fixed;
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: black;
+  gap: 20px;
+  border-left: 2px solid black;
+  padding: 15px;
 }
