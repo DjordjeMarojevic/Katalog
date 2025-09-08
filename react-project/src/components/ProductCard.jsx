@@ -3,17 +3,21 @@ import Card from "./Card.jsx";
 function ProductCard(props) {
   return (
     <Card>
-      <div className="productCard">
+      <Card.Media>
         <img src={props.image} alt={props.title} />
-      </div>
-      <h2 className={`${props.isFeatured ? "card1" : "card2"}`}>
-        {props.title}
-      </h2>
-      <p>{props.price}e</p>
-      <div>
+      </Card.Media>
+      <Card.Header>
+        <h2 className={`${props.isFeatured ? "card1" : "card2"}`}>
+          {props.title} {props.isFeatured ? "⭐" : ""}
+        </h2>
+      </Card.Header>
+      <Card.Body>
+        <p>{props.price}€</p>
+      </Card.Body>
+      <Card.Actions>
         <button onClick={props.onAdd}>Add to cart</button>
-        <button onClick={() => props.onDetails(props.id)}>Details</button>
-      </div>
+        <button onClick={props.onDetails}>Details</button>
+      </Card.Actions>
     </Card>
   );
 }

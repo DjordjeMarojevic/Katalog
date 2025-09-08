@@ -44,21 +44,14 @@ h2 {
   gap: 20px;
   padding: 20px;
   margin-top: 100px;
-}
-
-.kartica {
-  background-color: cadetblue;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  min-height: 100vh;
 }
 
 .card1 {
-  font-weight: bold;
-  font-style: italic;
-  font-size: 50px;
-  color: red;
+  background-color: #aaaa8f;
+}
+.card-body {
+  color: black;
 }
 
 footer {
@@ -70,9 +63,19 @@ footer {
   z-index: 1;
 }
 
-.productCard img {
-  width: 70%;
-  height: 70%;
+.kartica {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  border-radius: 25px;
+  background-color: white;
+}
+
+.kartica img {
+  width: 200px;
+  height: 200px;
 }
 
 .sideBar {
@@ -86,15 +89,41 @@ footer {
   padding: 15px;
 }
 
-#checkout {
-  position: absolute;
-  bottom: 0;
-  margin: 123px;
+.sidebarButton {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.kupon {
+  width: 100%;
+  height: 25px;
+  background-color: aliceblue;
+  color: black;
+}
+
+.queryinput {
+  width: 100%;
+  height: 25px;
+  background-color: aliceblue;
+  color: black;
+  font-size: 20px;
+}
+
+.toolbar select {
+  height: 50px;
+  background-color: aliceblue;
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
 }
 
 .sidebarContainer {
   display: flex;
   gap: 5px;
+  margin: 5px;
+  margin-bottom: 30px;
 }
 .sidebarContainer p {
   font-weight: bold;
@@ -121,4 +150,55 @@ footer {
   gap: 20px;
   border-left: 2px solid black;
   padding: 15px;
+}
+
+.nothingFound {
+  text-align: center;
+  height: 100vh;
+  width: 200%;
+  font-size: 50px;
+  font-weight: bold;
+  color: black;
+}
+
+.card-actions button {
+  background-color: green;
+  margin: 5px;
+}
+
+.toolbar button {
+  background-color: orange;
+}
+
+.checkboxContainer {
+  position: fixed;
+  top: 25%;
+  left: 25%;
+  background-color: white;
+  width: 50%;
+  height: 50vh;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 30px;
+  font-size: 20px;
+  z-index: 2000;
+  overflow: auto;
+  color: black;
+}
+.checkboxContainer button {
+  position: absolute;
+  bottom: 0;
+  left: 46%;
+}
+
+.inactive {
+  display: none;
+}
+
+.invisible {
+  opacity: 0.3;
+  pointer-events: none;
 }
