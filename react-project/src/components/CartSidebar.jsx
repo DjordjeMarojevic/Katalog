@@ -1,4 +1,6 @@
-function SideBar(props) {
+import { useNavigate } from "react-router-dom";
+
+function CartSidebar(props) {
   const handleDelete = (product) => {
     if (product.quantity > 0) {
       let a = props.numberOfProductsInCart - 1;
@@ -62,4 +64,4 @@ function SideBar(props) {
   );
 }
 
-export default SideBar;
+export default CartSidebar;

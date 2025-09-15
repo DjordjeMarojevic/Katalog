@@ -5,11 +5,9 @@ function Toolbar(props) {
         type="text"
         className="queryinput"
         value={props.query}
-        onChange={(e) => {
-          props.setQuery(e.target.value);
-          console.log(e.target.value);
-        }}
+        onChange={(e) => props.setQuery(e.target.value)}
       />
+
       <label>Category</label>
       <select
         id="categories"
@@ -18,23 +16,20 @@ function Toolbar(props) {
         onChange={(e) => props.setCategory(e.target.value)}
       >
         <option value="All">All</option>
-        {props.products.map((el) => {
-          return (
-            <option value={el.category} key={el.category}>
-              {el.category}
-            </option>
-          );
-        })}
+
+        {[...new Set(props.products.map((el) => el.category))].map((cat) => (
+          <option value={cat} key={cat}>
+            {cat}
+          </option>
+        ))}
       </select>
+
       <div>
         <label>
           <input
             type="checkbox"
             checked={props.featuredOnly}
-            onChange={(e) => {
-              props.setFeaturedOnly(e.target.checked);
-              console.log(e.target.checked);
-            }}
+            onChange={(e) => props.setFeaturedOnly(e.target.checked)}
           />
           Featured only
         </label>
@@ -48,8 +43,6 @@ function Toolbar(props) {
         <option value="price-desc">Price: High to Low</option>
         <option value="rating-desc">Rating: High to Low</option>
       </select>
-
-      <button onClick={props.onFilter}>Add filter</button>
     </div>
   );
 }
